@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calendario de adviento</title>
+  <meta name="theme-color" content="#0f1a2b">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Caveat:wght@500;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <canvas id="nieve" aria-hidden="true"></canvas>
+
+  <header class="cabecera">
+    <p class="antetitulo">Calendario de adviento</p>
+    <h1>Para <span id="nombre"></span></h1>
+    <p class="subtitulo" id="cuenta"></p>
+  </header>
+
+  <main id="calendario" class="calendario" aria-label="Casillas del calendario"></main>
+
+  <footer class="pie">Con cariño, <span id="firma"></span></footer>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-fondo" data-cerrar></div>
+    <article class="tarjeta" role="dialog" aria-modal="true" aria-labelledby="tarjeta-dia">
+      <button class="cerrar" data-cerrar aria-label="Cerrar">×</button>
+      <p class="tarjeta-dia" id="tarjeta-dia"></p>
+      <div id="tarjeta-contenido"></div>
+    </article>
+  </div>
+
+  <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+
+  <script src="contenido.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
