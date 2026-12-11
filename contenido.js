@@ -4,7 +4,7 @@
 // ============================================================
 
 const CONTENIDO = {
-  nombre: "[Su nombre]",   // cómo la llamas: aparece en la portada
+  nombre: "Sofia",   // cómo la llamas: aparece en la portada
   firma: "Elias",
   anio: 2026,
 
@@ -16,15 +16,13 @@ const CONTENIDO = {
     11: {
       tipo: "carta",
       titulo: "Bienvenida a tu calendario",
-      texto: `Hola, [Su nombre]:
-
-[Escribe aquí tu carta. Este es un borrador que puedes cambiar entero.]
+      texto: `Hola, Sofia:
 
 Desde hoy hasta Nochebuena, cada día se abrirá una casilla nueva de este calendario. Algunas traen cosas que te quiero decir, otras son vales que puedes canjear cuando quieras, y otras traen pistas de tu regalo de Reyes.
 
 Hay una regla importante: algunos días te daré un número. Son las piezas de un código secreto, y el día 24 lo necesitarás para abrir la última casilla. Apúntalos bien, porque alguno solo lo verás una vez.
 
-No hagas trampas ni intentes abrir los días antes de tiempo (lo sabré 😉).
+No hagas trampas ni intentes abrir los días antes de tiempo (lo sabré).
 
 Te quiero,`
     },
