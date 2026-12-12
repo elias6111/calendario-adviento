@@ -31,17 +31,20 @@ Te quiero,`
       tipo: "digito",
       posicion: 1,
       texto: "Aquí tienes la primera pieza del código secreto. Guárdala: el día 24 te hará falta."
+      unaVez: true,   // solo se puede ver la primera vez que se abre
+      texto: "Esta pieza del código solo la vas a ver ahora. Apúntala en algún sitio seguro, porque cuando cierres esta casilla no volverá a aparecer."
+
     },
 
     13: {
       tipo: "lista",
       titulo: "5 razones por las que te amo",
       items: [
-        "[Razón 1]",
-        "[Razón 2]",
-        "[Razón 3]",
-        "[Razón 4]",
-        "[Razón 5]"
+        "La forma en la que me tratas",
+        "Tus chistes, aunque son mas malos que las drogas",
+        "El equipo inseparable que hacemos",
+        "Contigo puedo ser yo mismo",
+        "Tus pies"
       ],
       pie: "Y podría seguir, pero el calendario tiene que durar hasta el 24."
     },
@@ -49,7 +52,7 @@ Te quiero,`
     14: {
       tipo: "pista",
       titulo: "Primera pista del regalo de Reyes",
-      texto: "[Escribe aquí la primera pista]"
+      texto: "Tiene pulmones pero no respira solo"
     },
 
     15: {
