@@ -30,7 +30,7 @@ Te quiero,`
     12: {
       tipo: "digito",
       posicion: 1,
-      texto: "Aquí tienes la primera pieza del código secreto. Guárdala: el día 24 te hará falta."
+      texto: "Aquí tienes la primera pieza del código secreto. Guárdala: el día 24 te hará falta.",
       unaVez: true,   // solo se puede ver la primera vez que se abre
       texto: "Esta pieza del código solo la vas a ver ahora. Apúntala en algún sitio seguro, porque cuando cierres esta casilla no volverá a aparecer."
 
