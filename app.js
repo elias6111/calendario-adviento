@@ -139,9 +139,14 @@
     },
 
     linea(info, caja) {
+      const fotos = info.hitos.filter((h) => h.foto).slice(0, 3);
       caja.innerHTML = `<h2>${esc(info.titulo)}</h2>
-        <ol class="linea">${info.hitos.map((h, i) => `<li ${retraso(i)}>
-          <span class="fecha">${esc(h.fecha)}</span><h3>${esc(h.titulo)}</h3><p>${esc(h.texto)}</p></li>`).join("")}</ol>`;
+        <div class="linea-aviso">
+          <div class="mini-polaroids" aria-hidden="true">${fotos.map((h) =>
+            `<span style="background-image:url('${esc(h.foto)}')"></span>`).join("") || "<span></span><span></span><span></span>"}</div>
+          <p>${esc(info.intro || "")}</p>
+          <a class="boton" href="historia.html${MODO_ELIAS ? "?elias" : ""}">Ver nuestra línea del tiempo</a>
+        </div>`;
     },
 
     vale(info, caja) {

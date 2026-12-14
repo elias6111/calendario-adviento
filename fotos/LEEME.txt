@@ -1,0 +1,3 @@
+Pon aqui las fotos de la linea del tiempo (dia 15).
+Luego escribe su nombre en contenido.js, dia 15: foto: "fotos/1.jpg"
+Mejor .jpg y no muy grandes (menos de 1 MB cada una) para que cargue rapido en el movil.

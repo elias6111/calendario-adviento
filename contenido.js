@@ -54,15 +54,24 @@ Te quiero,`
       texto: "Tiene pulmones pero no respira solo"
     },
 
+    // Día 15: la línea del tiempo se abre en una página aparte (historia.html).
+    //   · Las fotos van en la carpeta fotos/ y aquí pones su nombre: "fotos/1.jpg".
+    //     Si dejas foto: "" sale un hueco de polaroid vacío.
+    //   · Puedes poner tantos momentos como quieras (se van alternando arriba y abajo).
+    //   · Textos cortos (2-4 líneas) para que quepan bien en el móvil.
+    //   · titulo es opcional: si lo dejas "", solo sale la fecha y el texto.
     15: {
       tipo: "linea",
-      titulo: "Nuestra historia",
+      titulo: "Mis fotos favoritas",
+      intro: "Hoy no cabe en una casilla: te he preparado una línea con mis fotos favoritas.",
+      frase: "Todo lo que hemos vivido hasta llegar aquí",   // sale a la izquierda, junto al título
       hitos: [
-        { fecha: "[Fecha]", titulo: "[El día que nos conocimos]", texto: "[Cómo fue]" },
-        { fecha: "[Fecha]", titulo: "[Nuestra primera cita]",     texto: "[Qué hicimos]" },
-        { fecha: "[Fecha]", titulo: "[Cuando empezamos]",          texto: "[Qué pasó]" },
-        { fecha: "[Fecha]", titulo: "[Un viaje o un recuerdo]",    texto: "[Qué recuerdas]" },
-        { fecha: "Hoy",     titulo: "Y lo que nos queda",          texto: "[Algo que quieras decirle sobre el futuro]" }
+        { fecha: "Fiestas de Villa", titulo: "Nuestra primera foto juntos", texto: "Grandes fiestas a mi parecer, contigo del inicio para siempre",      foto: "fotos/1.jpg" },
+        { fecha: "Scape Room", titulo: "Scape Room",     texto: "Experiencia top que hay que repetir (Te carree)",   foto: "fotos/2.jpg" },
+        { fecha: "Fiestas de Villa II", titulo: "Mi foto favorita",          texto: "No hay que añadir nada mas",      foto: "fotos/3.jpg" },
+        { fecha: "Fiestas de Villa II", titulo: "Foto molt bonic",    texto: "Para recordar que somos unos borrachos que no van a los seminarios", foto: "fotos/4.jpg" },
+        { fecha: "Patinaje", titulo: "En un futuro corto",              texto: "Estos somos tu y yo en nada", foto: "fotos/5.jpg" },
+        { fecha: "Viaje",     titulo: "En un futuro no tan corto",          texto: "Aqui va a ir una foto de nuestro viaje", foto: "fotos/6.jpg" }
       ]
     },
 

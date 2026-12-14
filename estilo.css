@@ -484,3 +484,18 @@ h1 span { font-family: var(--mano); font-weight: 700; color: var(--oro); font-si
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .razones li, .linea li, .canciones li { opacity: 1; }
 }
+
+/* día 15: enlace a la línea del tiempo */
+.linea-aviso { text-align: center; }
+.linea-aviso .boton { text-decoration: none; margin-top: .4rem; }
+.mini-polaroids { display: flex; justify-content: center; margin: .4rem 0 1.2rem; height: 7.5rem; }
+.mini-polaroids span {
+  width: 5.6rem; height: 6.6rem;
+  margin: 0 -.6rem;
+  background: #e9dcc3 center / cover no-repeat;
+  border: 6px solid #fff; border-bottom-width: 18px;
+  box-shadow: 0 6px 14px rgba(0,0,0,.22);
+}
+.mini-polaroids span:nth-child(1) { transform: rotate(-8deg) translateY(6px); }
+.mini-polaroids span:nth-child(2) { transform: rotate(3deg); z-index: 1; }
+.mini-polaroids span:nth-child(3) { transform: rotate(9deg) translateY(8px); }

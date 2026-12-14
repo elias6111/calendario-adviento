@@ -21,3 +21,10 @@ El código del 24 está en `codigo: ["1", "4", "0", "2"]`. Cada cifra sale un d�
 - Abre `index.html` en el navegador.
 - Añade `?elias` a la dirección para verlo todo abierto (vista previa: no guarda nada).
 - Lo abierto se guarda en el navegador de ella (`localStorage`).
+
+## Línea del tiempo (día 15)
+
+La casilla 15 abre una página aparte: `historia.html` (la página no tiene bloqueo; lo que se bloquea es la casilla).
+- Fotos en la carpeta `fotos/`.
+- Textos y nombres de las fotos en `contenido.js`, día 15 (`hitos`).
+- Vista previa: `historia.html?elias` (las fotos que falten salen como hueco con su nombre).
