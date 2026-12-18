@@ -79,13 +79,13 @@ Te quiero,`
       tipo: "vale",
       titulo: "Vale por una cita",
       texto: "Una cita en la que tú decides todo: el sitio, el plan y la hora. Yo solo digo que sí.",
-      condiciones: "Canjeable cuando quieras. Sin quejas por mi parte (prometido)."
+      condiciones: "Canjeable cuando quieras. Sin quejas por mi parte (No seas mala plis)."
     },
 
     17: {
       tipo: "pista",
       titulo: "Segunda pista del regalo de Reyes",
-      texto: "[Escribe aquí la segunda pista]"
+      texto: "Tienen brazos que jamás te van a abrazar"
     },
 
     18: {
@@ -123,7 +123,7 @@ Te quiero,`
       tipo: "vale",
       titulo: "Vale por un masaje",
       texto: "Un masaje sin prisas, cuando tú lo pidas.",
-      condiciones: "Válido cualquier día. Aceite y música relajante incluidos."
+      condiciones: "Válido cualquier día."
     },
 
     23: {
